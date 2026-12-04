@@ -1,15 +1,20 @@
+
 ---
 layout: project
-title: 4300 Project
-description: ADD DESCRIPTION
-Technologies: 
+title: MAE 4300 Final Report
+description: MAE 4300 Final Report
+Technologies:
 image: /assets/images/Fin Array Heater.png
 ---
 
-**Summary of Project**
+## Summary of Project
 
-Add summary later 
+*Project summary coming soon.*
 
-**PDF of the report:**
+## Project Image
 
-[Download the full PDF]({{ "/assets/images/MAE_3240_HW5.pdf" | relative_url }})
+*Project image coming soon.*
+
+## Final Report
+
+[Download the full PDF]( {{ "/assets/images/MAE_4300_Final_Report.pdf" | relative_url }} )
