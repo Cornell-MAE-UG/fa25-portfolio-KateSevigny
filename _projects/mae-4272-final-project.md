@@ -3,7 +3,7 @@ layout: project
 title: MAE 4272 Final Project
 description: Blade Design
 Technologies:
-image: /assets/images/Fin Array Heater.png
+image: /assets/images/Iso View.png
 permalink: /projects/MAE-4272-Final-Project/
 ---
 
