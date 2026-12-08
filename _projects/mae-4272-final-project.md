@@ -1,20 +1,29 @@
 ---
 layout: project
 title: MAE 4272 Final Project
-description: MAE 4272 Final Project
+description: Blade Design
 Technologies:
 image: /assets/images/Fin Array Heater.png
 permalink: /projects/MAE-4272-Final-Project/
 ---
 
-## Summary of Project
+## Project Overview
 
-Project summary coming soon.
+What we were asked to design and why
 
-## Project Image
+## Design Process
 
-Project image coming soon.
+Key decisions, iterations, or modeling steps my team performed
 
-## Final Report
+## Testing Summary 
 
-PDF attachment coming soon.
+How the blades were tested and what data we analyzed
+
+## My Contribution
+
+Briefly describe what I worked on (here include graphs, basically copy slides)
+
+## Figures 
+
+Plots, CAD image, photos
+
