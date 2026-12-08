@@ -3,7 +3,7 @@
 layout: project
 title: MAE 4272 Final Project
 description: MAE 4272 Final Project
-technologies:
+Technologies:
 image: /assets/images/Fin Array Heater.png
 permalink: /projects/MAE-4272-Final-Project/
 ---
