@@ -11,7 +11,7 @@ permalink: /projects/MAE-4300-Final-Report/
 
 The most interesting aspects of this course to me were the relationship between the public and engineering firms, such as Boeing. As seen in the 737-Max crisis, public outrage and news publications took over the scientific world. In a time of increasing internet connectivity, I think fostering public trust in engineering is of utmost importance.
 
-## Essay
+## Public Trust in Engineering in the Context of Boeing 737-Max
 
 In spring of 2019, I was flying from Las Vegas, Nevada to Orlando, Florida for a volleyball tournament. In a cruel twist of fate, this long-haul flight was taking place only a few days after the Ethiopian Airlines Flight 302 accident. After days of scrolling on social media the more vocal team moms expressed their concerns flying. They were outraged at airlines putting paying customers on unsafe flight vehicles. They demanded full transparency with the airlines, notably expressing the need to be put on an Airbus manufactured plane. After safely returning to Florida, the moms still held frustration with “whatever engineers were responsible for deaths of innocents.” Years later, uneducated public mistrust and animosity towards engineers is fascinating to me. In the age of social media and self-taught experts, when is this mistrust actually warranted? What can engineers do to right the previous wrongs of other companies? Does the role truly fall onto the engineer or just some marketing team trying to spin a good story?
 
