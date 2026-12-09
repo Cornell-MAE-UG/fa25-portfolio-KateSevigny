@@ -1,16 +1,17 @@
 ---
 layout: project
 title: MAE 4300 Final Report
-description: Essay Title
+description: Public Trust in Engineering in the Context of Boeing 737-Max
 technologies:
 image: /assets/images/Hero_Mobile_737MAX.jpg
 permalink: /projects/MAE-4300-Final-Report/
 ---
 
-## Engineers and Society Essay Title
+## Summary
 
-Write essay here 
+The most interesting aspects of this course to me were the relationship between the public and engineering firms, such as Boeing. As seen in the 737-Max crisis, public outrage and news publications took over the scientific world. In a time of increasing internet connectivity, I think fostering public trust in engineering is of utmost importance.
+
+## Essay
 
 ## References 
-
-Include Any references
+PBS Documentary: Boeing's Fatal Flaw
