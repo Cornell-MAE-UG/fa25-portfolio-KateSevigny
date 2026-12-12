@@ -25,7 +25,7 @@ At a high level, the matlab model inputs blade geometry, material properties, en
 
 ## Testing Summary 
 
-To have a benchmark comparison, Lab 4 Blade 7 data was compared. It was found that this blade generated 4.2X the Lab 4 power output, a measured 1.57 W.
+To have a benchmark comparison, Lab 4 Blade 7 data was compared. It was found that this blade generated 4.2X the Lab 4 power output, a measured 1.57 W. The blade was put in the tunnel and the tunnel was brought up to the test speed. Then, a torque was applied via torque wrench to simulate the power output. The Power vs Rotation graph is linked shown below. The resultant power coefficient (cp) is 0.3 which is respectable considering the time constraints of one attempt.
 
 ## My Contribution
 
