@@ -22,13 +22,13 @@ Once the blade was designed, it is necessary to evaluate the equipment operating
 
 At a high level, the matlab model inputs blade geometry, material properties, environmental conditions, and a design wind speeds for force evaluation. A wind sweep is conducted to calculate torque and peak bending stress at each wind speed between 0-12 m/s. Then, a design wind speed can be chosen to evaluate the bending stress along the radius of the blade. Through these tests, the predicted torque of 2.18 N-cm and power of 4.57 W was calculated. The estimated torque values for a range of wind speeds is shown in figure 3. At design conditions of U = 6 m/s the peak bending stress is modeled in figure 4. Both figures show how the design conditions should not result in any turbine failure.
 
-![MAE 4272 Final Project]({{ "/assets/blade" | relative_url }})
+![MAE 4272 Final Project]({{ "/assets/blade.png" | relative_url }})
 
 ## Testing Summary 
 
 To have a benchmark comparison, Lab 4 Blade 7 data was compared. It was found that this blade generated 4.2X the Lab 4 power output, a measured 1.57 W. The blade was put in the tunnel and the tunnel was brought up to the test speed. Then, a torque was applied via torque wrench to simulate the power output. The Power vs Rotation graph is shown below. The resultant power coefficient (cp) is 0.3 which is respectable considering the time constraints of one attempt.
 
-![MAE 4272 Final Project]({{ "/assets/test resolution" | relative_url }})
+![MAE 4272 Final Project]({{ "/assets/test resolution.png" | relative_url }})
 
 ## My Contribution
 
