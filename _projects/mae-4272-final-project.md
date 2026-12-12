@@ -2,7 +2,7 @@
 layout: project
 title: MAE 4272 Final Project
 description: Blade Design
-Technologies: LabViewVI, Wind Tunnel, ANSYS Fluent, MatLab
+technologies: LabViewVI, Wind Tunnel, ANSYS Fluent, MatLab
 image: /assets/images/Iso View.png
 permalink: /projects/MAE-4272-Final-Project/
 ---
