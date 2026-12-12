@@ -34,7 +34,4 @@ To have a benchmark comparison, Lab 4 Blade 7 data was compared. It was found th
 
 I spearheaded the design and modeling of the blade. I found the airfoil and created the CAD model. Given my designed geometry, I modified the matlab script from Lab 5 and inputted my new geometry. From there, I consulted with the group about the operating conditions and possible experiments to test the blades.
 
-## Figures 
-
-Plots, CAD image, photos
 
